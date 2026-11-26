@@ -10,6 +10,11 @@ The canonical app uses PCA (eigenfaces) to reduce face-image dimensions and an a
 
 ## Architecture
 
+![FaceRecognition_PCA_ANN architecture map](docs/images/facerecognition-pca-ann-architecture.png)
+
+[Architecture notes](docs/architecture.md) · [Editable SVG](docs/images/facerecognition-pca-ann-architecture.svg)
+
+
 ```mermaid
 flowchart LR
     A[Face images] --> B[Dataset preparation]
