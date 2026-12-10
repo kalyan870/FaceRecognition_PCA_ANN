@@ -31,7 +31,7 @@ The diagram summarizes the canonical project; this pointer repository does not c
 
 ## Run and demo
 
-Use the canonical repository's [README setup instructions](https://github.com/kalyan870/FaceRecognition-PCA-ANN#run-locally) and its hosted [Streamlit demo](https://appapppy-82gfkkrhjfskrpay5mtyqz.streamlit.app/). The demo may be unavailable while it starts or sleeps.
+Use the canonical repository's [README setup instructions](https://github.com/kalyan870/FaceRecognition-PCA-ANN#run-locally) and its hosted [Streamlit demo](https://appapppy-82gfkkrhjfskrpay5mtyqz.streamlit.app/). The hosted demo currently redirects unauthenticated visitors to Streamlit sign-in; the canonical repository includes local setup instructions.
 
 ## Repository status
 
