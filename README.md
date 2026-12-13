@@ -1,5 +1,7 @@
 # Face Recognition PCA + ANN
 
+[![GitHub repository](https://img.shields.io/badge/GitHub-kalyan870%2FFaceRecognition_PCA_ANN-181717?style=flat-square&logo=github)](https://github.com/kalyan870/FaceRecognition_PCA_ANN) [![Primary language](https://img.shields.io/badge/Primary%20language--2563eb?style=flat-square)](https://github.com/kalyan870/FaceRecognition_PCA_ANN) [![Hosted preview](https://img.shields.io/badge/Hosted%20preview-Open-2ea44f?style=flat-square)](https://appapppy-82gfkkrhjfskrpay5mtyqz.streamlit.app/)
+
 This repository is a legacy project pointer. The maintained implementation, setup guide, model files, and architecture notes live in the canonical repository:
 
 **[Open FaceRecognition-PCA-ANN](https://github.com/kalyan870/FaceRecognition-PCA-ANN)**
